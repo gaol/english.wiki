@@ -29,13 +29,13 @@
 
 - fold: "包；折叠；交叉；拥抱; 折层；折痕"
 
-- foled: "折叠的；褶皱的"
+- folded: "折叠的；褶皱的"
 
 - scalar: "标量的，数量的；梯状的，分等级的; 【数】标量，数量"
 
 - vector: "向量；矢量；带菌者； (无线电)导引"
 
-- asterisk: "星号"
+- asterisk: " ['æstərɪsk] 星号"
 
 - ampersand: "['æmpərsænd] & 符号"
 

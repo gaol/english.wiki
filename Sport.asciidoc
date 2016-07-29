@@ -1,0 +1,3 @@
+= Sport English Words
+
+- football: "足球"

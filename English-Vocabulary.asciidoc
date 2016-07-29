@@ -1,6 +1,9 @@
 = English Vocabulary
 :toc: left
 
+include::Misc[]
+- Miscellaneous English Words
+
 include::Verbs[]
 - Common Verb English Words
 

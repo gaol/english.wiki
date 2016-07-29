@@ -1,6 +1,8 @@
 = English Vocabulary
 :toc: left
 
+include::Verbs[]
+- Common Verb English Words
 
 include::Material[]
 - Common material words

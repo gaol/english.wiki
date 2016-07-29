@@ -1,0 +1,138 @@
+= Miscellaneous English Words
+
+- causality: "因果关系"
+
+- "backward causality": "倒置因果关系"
+
+- attorney: "辩护师, 律师"
+
+- prominent: "['prɑːmɪnənt] 突出的，显著的；杰出的；卓越的"
+
+    ____
+    example: "Einstein was a prominent scientist"
+    ____
+
+- tune: "曲调；调子；和谐；协调；数量"
+
+    ____
+    example: "performance tuning: 性能优化"
+    ____
+
+- fold: "包；折叠；交叉；拥抱; 折层；折痕"
+
+- foled: "折叠的；褶皱的"
+
+- scalar: "标量的，数量的；梯状的，分等级的; 【数】标量，数量"
+
+- vector: "向量；矢量；带菌者； (无线电)导引"
+
+- asterisk: "星号"
+
+- ampersand: "['æmpərsænd] & 符号"
+
+- anchor: "锚"
+
+- literal: "字面的，无夸张的"
+
+- significant: "意义重大的； 有效的"
+
+- league: "种类；社团；联盟；同盟；里格（长度单位，约为3英里或3海里）"
+
+    ____
+    example: "Our club is a member of the Football League"
+    ____
+
+- leftover: "残留物，吃剩的饭菜；剩余物；残余的；吃剩的"
+
+- cruft: "令人讨厌的东西，不整齐的部分"
+
+- interfere: "妨碍；干涉的；多管闲事的"
+
+    ____
+    - "interfere with": "Constant interruptions interfere with my work"
+    ____
+
+- round: "圆的；球形的；丰满的；完整的；整数的；不确切的；大量的；坦率的；严厉粗暴的;"
+
+    ____
+    - "环绕地；周长；调转方向；依次；到某处"
+    - "围绕；在另一侧；四处"
+    - "一局(轮)；常规活动；巡视；圆形物；(由一人给大家买的)一巡饮料；一整片面包；一阵(掌声)；一发(子弹)"
+    - "绕行；弄圆；使成为整数"
+    ____
+
+- around: "到处；在 ... 附近；围绕；大约；符合"
+
+    ____
+    - "到处；在周围；现有；闲散地；转弯；掉头"
+    - "存在的；在风行的"
+
+    >"
+       around和round相似，均作副词和介词用。美国人习惯用around. turn around
+       around有一些固定的搭配，如around and about，around and above，all around
+       round与around的比较：round常指在圈内或者曲线上的移动或定位。而around则指不明确的，模糊的移动或定位。
+       example:
+            she walked round the car and looked at the wheels.
+            could you pass the cups round, please?
+            The children were running around everywhere.
+     "
+    ____
+
+- surround: "包围；环绕"
+
+    ____
+    - "The house was surrounded by high walls"
+    ____
+
+- convex: "中凸的；凸圆的；凸面的; 凸状；凸面体；凸透镜"
+
+- shallow: "浅的；薄的"
+
+- hollow: "空的；空洞的；凹陷的；虚伪的；(声音)沉闷的"
+
+   ____
+   - "山谷；洞；窟窿"
+   - "The Indians used to hollow out a log to make a canoe"
+   ____
+
+- canoe: " [kə'nuː]	独木舟"
+
+   ____
+   - "They were canoeing in the lake"
+   ____
+
+- campsite: "营地"
+
+- sear: " [sɪr]	 使 ... 干枯；烤焦；用强烈的感情影响"
+
+   ____
+   - "变得干枯"
+   - "枯萎的；烤焦的"
+   - "烤焦的痕迹"
+   - "The autumn breeze blows down sear leaves"
+   ____
+
+- breeze: "微风；<口>轻而易举的事；焦炭渣"
+
+   ____
+   - "飘然而行；轻松通过"
+   ____
+
+- urban: "城市的"
+
+- protest: "抗议"
+
+- track: "轨道；足迹，踪迹；小道"
+
+- dip: "浸，泡，蘸；舀取；把伸入"
+
+   ____
+   - "浸；下降，下沉；倾斜；舀，掏"
+   - "下沉，下降；倾斜；浸渍，蘸湿"
+   ____
+
+- hoard: "[hɔːrd] 贮藏; 贮藏；储存"
+
+   ____
+   - "A large number of animals hoard plant seeds"
+   ____

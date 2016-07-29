@@ -5,6 +5,11 @@
 - "backward causality": "倒置因果关系"
 
 - attorney: "辩护师, 律师"
+- Lawyer: "律师， general term"
+   ____
+     Lawyer is a general term for a person who gives legal device and aid and who conducts suits in court
+     An attorney or, more correctly, an attorney-at-law, is a member of the legal profession who represents a client in court when pleading or defending a case.
+   ____
 
 - prominent: "['prɑːmɪnənt] 突出的，显著的；杰出的；卓越的"
 

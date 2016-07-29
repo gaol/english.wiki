@@ -3,7 +3,7 @@
 
 
 include::Material[]
-- Common
+- Common material words
 
 include::Kitchen[]
 - words used in kitchen

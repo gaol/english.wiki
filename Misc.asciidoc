@@ -4,7 +4,10 @@
 
 - "backward causality": "倒置因果关系"
 
+- "legal device": "合法手段"
+
 - attorney: "辩护师, 律师"
+
 - Lawyer: "律师， general term"
 
    ____

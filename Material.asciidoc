@@ -1,0 +1,15 @@
+= Material English Words
+
+- copper: "铜"
+
+- silver: "银"
+
+- gold: "金子"
+
+- fuse: "保险丝，熔线；导火线，雷管；"
+
+   ____
+    - "使融合；使融化；"
+   ____
+
+- compartment: "[电] 隔室"

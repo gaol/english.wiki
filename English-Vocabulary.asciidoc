@@ -1,6 +1,10 @@
 = English Vocabulary
 :toc: left
 
+
+include::Material[]
+- Common
+
 include::Kitchen[]
 - words used in kitchen
 
@@ -14,4 +18,7 @@ include::food[]
 - words used in food
 
 include::clothes[]
-- Clothese words
+- Clothes words
+
+include::Tools[]
+- Tools English Words

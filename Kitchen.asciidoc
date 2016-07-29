@@ -1,0 +1,170 @@
+= Kitchen English words
+
+- pan: "锅，平底锅; 盘子；盘状物；淘盘"
+
+- saucepan: "长柄深锅，有手柄，比较深的平底锅"
+
+- "frying-pan": "长柄平锅；煎锅"
+
+- wok: " [wɑːk], 炒菜锅； 圆形底部的中国式炒瓢"
+
+    ____
+    pan with convex bottom
+    ____
+
+- fridge: "电冰箱, 或者 电冰箱的冷藏室"
+
+    ____
+    "short form of refrigerator"
+    ____
+
+- refrigerator: "电冰箱"
+
+- freezer: "电冰箱里的冷冻室"
+
+- chiller: "小型的 refrigerator, common used for wine"
+
+- pantry: "食品储藏室；餐具室"
+
+- "chopping board": "厨房案板"
+
+- bowl: "碗"
+
+- chopsticks: "筷子"
+
+- cooker: "炉具"
+
+- spoon: "勺子"
+
+- fork: "叉子"
+
+- knife: "刀"
+
+- "Chinese chopper": "菜刀"
+
+- "dish rack": "碗架"
+
+- dish: "盘；碟；一道菜；菜肴；碟状物"
+
+    ____
+    "使成碟状；装盘"
+    "闲谈"
+    examples:
+        - "That dish is too shallow to serve soup in"
+        - "She asked Mary to help her dish up the dinner. 把菜分盛到盘子里"
+    ____
+
+- plate: "碟；金属板；板块；盘"
+
+    ____
+    - "电镀；用金属板固定；为 ... 制印版；给 ... 装钢板"
+    - "He wanted to plate copper with silver"
+    - > "
+        plate 的基本意思是“盆子,盘子”,是一种可用以盛汤、也可用以装菜的比dish浅的盘子,是可数名词
+        plate 作“金属牌”解时一般指印有某人或商店姓名的门牌或招牌,是可数名词
+        "
+    ____
+
+- sink: "水槽"
+
+- tap: "龙头；塞子；窃听"
+
+    ____
+    - "轻拍；轻敲；鞋掌"
+    - "轻拍；轻击；补鞋掌；选择"
+    - "开发；利用；索要；装龙头；窃听"
+    - "The water leaked from the tap drop by drop"
+    - "The tooth hurts when I tap it"
+    ____
+
+- jug: "[dʒʌɡ] 水壶；罐；<俚>监牢"
+
+    ____
+    - "She filled the jug with fresh water."
+    ____
+
+- mug: "脸；杯；一杯的量；恶棍 大杯子"
+
+    ____
+    - "bigger and thicker; used for coffee and chocolate"
+    ____
+
+- cup: "杯子"
+
+    ____
+    - "used for tea"
+    ____
+
+- tin: "锡；罐头；听头"
+
+    ____
+    - "锡制的"
+    - "镀锡于"
+    ____
+
+- can: "可以；能"
+    - "罐头"
+
+- teapot: "茶壶"
+
+- kettle: "水壶"
+
+- toast: "吐司；烤面包"
+
+    ____
+    - "祝酒；祝酒词；被祝酒的人"
+    - "烤；烘"
+    - "(为 ... )祝酒"
+    ____
+
+- toaster: "烤面包机；烤面包的人；祝酒人"
+
+- oven: "烤箱；烤炉"
+
+- "microwave oven": "微波炉"
+
+- broom: "扫把; 金雀花"
+
+    ____
+    - "清扫"
+    - "We use broom to sweep [swiːp] the floor."
+    ____
+
+- "dustpan": "簸箕"
+
+- mop: "拖把"
+
+- jar: "罐子"
+
+- blender: "['blendər] 混合的人；混合器；搅拌器；果汁机"
+
+- corkscrew: " ['kɔːrkskruː]	拔塞钻；螺丝锥"
+
+    ____
+    - "作螺旋状的前进；强硬地拉出；探听"
+    - "It's a corkscrew and bottle-opener all in one"
+    ____
+
+- kettle: "['ketl] 水壶；坑穴; 特指茶壶; pot 的一种"
+
+    ____
+    - "烧水的壶"
+    ____
+
+- pot: "壶的总称, pottery 的一种"
+
+- pottery: "陶器的总称"
+
+- steamer: "蒸锅"
+
+- "gas stove": "煤气炉"
+
+- "electric stove": "电炉"
+
+- cupboard: "碗柜"
+
+- "dustbin": "垃圾箱"
+
+- "garbage can": "垃圾桶"
+
+- "kitchen range": "灶"

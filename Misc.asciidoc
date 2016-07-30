@@ -1,5 +1,7 @@
 = Miscellaneous English Words
 
+- miserable: "unhappy, uneasy"
+
 - causality: "因果关系"
 
 - "backward causality": "倒置因果关系"

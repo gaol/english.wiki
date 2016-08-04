@@ -1,5 +1,12 @@
 = Miscellaneous English Words
 
+- "boil down": "浓缩； 把 ... 煮稠； 简缩； 节略"
+
+   ____
+   Can you boil down the facts to a short statement?
+   Presuming all 3.3 commits are also on 3.4, it boils down to 109 additional changes.
+   ____
+
 - miserable: "unhappy, uneasy"
 
 - causality: "因果关系"

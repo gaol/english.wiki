@@ -1,6 +1,9 @@
 = English Vocabulary
 :toc: left
 
+include::Restaurant[]
+- Words used to order in restaurant
+
 include::Misc[]
 - Miscellaneous English Words
 

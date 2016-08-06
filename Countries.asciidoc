@@ -1,3 +1,5 @@
 == countries and locations
 
 - Venezuela: "委内瑞拉"
+
+- Senegal: "塞内加尔"

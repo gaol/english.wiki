@@ -1,6 +1,9 @@
 = English Vocabulary
 :toc: left
 
+include::Countries[]
+- not only countries, but also other locations
+
 include::Restaurant[]
 - Words used to order in restaurant
 

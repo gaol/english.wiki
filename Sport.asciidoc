@@ -21,15 +21,16 @@
 - baton: " [bə'tɑːn] 接力棒; 指挥棒；接力棒；警棍；权杖；短棍"
 
 - athletics: 田径运动
-  - "track events": "跑步等运动"
+* "track events": "跑步等运动"
+* "field events": "跳远等运动"
+ * "jumping events"
+   ** "high jump": "跳高"
+   ** "long jump": "跳远"
+   ** "triple jump": "三级跳"
+   ** "pole vault": "撑杆跳"
+ * "throwing events"
+   ** "shot-put": "掷铅球"
+   ** "discus": "铁饼"
+   ** "hammer throw": "链球"
+   ** "javelin": "spear-like object, 标枪"
 
-  - "field events": "跳远等运动"
-    * "jumping events"
-         * * "high jump": "跳高"
-         - "long jump": "跳远"
-         - "triple jump": "三级跳"
-         - "pole vault": "撑杆跳"
-
-    - "throwing events"
-         - "shot-put": "掷铅球"
-         * "discus": "铁饼"

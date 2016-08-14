@@ -22,6 +22,7 @@
 
 - athletics: 田径运动
 * "track events": "跑步等运动"
+ * "decathlon": "十项全能； Decathlon Group:  迪卡农"
 * "field events": "跳远等运动"
  * "jumping events"
    ** "high jump": "跳高"
@@ -33,4 +34,5 @@
    ** "discus": "铁饼"
    ** "hammer throw": "链球"
    ** "javelin": "spear-like object, 标枪"
+* "bell lap": "the final lap in a distance race, signaled by the ringing of a bell"
 

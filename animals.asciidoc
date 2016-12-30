@@ -15,3 +15,7 @@
    - "用袋送信件"
    - "A kangaroo carries its young in a pouch"
    ____
+
+- aquarium: "水族馆"
+- dolphin: "海豚"
+- shark: "鲨鱼"

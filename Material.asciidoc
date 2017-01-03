@@ -13,3 +13,5 @@
    ____
 
 - compartment: "[电] 隔室"
+
+- detergent: "清洁剂"

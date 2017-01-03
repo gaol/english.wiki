@@ -1,0 +1,7 @@
+== countries and Locations
+
+- Venezuela: "委内瑞拉"
+
+- Senegal: "塞内加尔"
+
+- premise: "场地"

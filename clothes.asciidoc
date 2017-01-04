@@ -8,6 +8,8 @@
   * flats/pumps: "平底鞋"
   * sneakers/trainers: "运动鞋"
   * loafer: "男士皮鞋，无鞋带"
+  * lace-ups: "系鞋带的皮鞋"
+  * brogues: "带有一定图案的皮鞋"
   * jelly shoe: "透明的那种凉拖"
   * flip-flops: "人字拖"
   * slippers: "屋子里穿的软软的拖鞋"

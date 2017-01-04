@@ -1,3 +1,19 @@
 = Clothes English Words
 
 - jumper: "跳跃者；跳高运动员；雪橇；[电]跳线; 无袖连衣裙；套头衫；连衫裤童装；工作夹克"
+
+- shoes:
+
+  * sandal: "凉鞋"
+  * flats/pumps: "平底鞋"
+  * sneakers/trainers: "运动鞋"
+  * loafer: "男士皮鞋，无鞋带"
+  * jelly shoe: "透明的那种凉拖"
+  * flip-flops: "人字拖"
+  * slippers: "屋子里穿的软软的拖鞋"
+  * clogs: "木屐；或者踢踏舞穿的鞋"
+  * platform: "女士穿的高跟鞋，跟是那种平的，很高"
+  * court shoes: "女士穿的矮跟的鞋，跟也是平的"
+  * kitten heels: "女士穿的矮跟的鞋，跟是尖的"
+  * stiletto: "女士高跟鞋，跟很高，很尖"
+

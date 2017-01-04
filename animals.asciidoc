@@ -19,3 +19,7 @@
 - aquarium: "水族馆"
 - dolphin: "海豚"
 - shark: "鲨鱼"
+
+- breed: "血统；品种"
+  * "Many animals are breeds that are now quite rare"
+

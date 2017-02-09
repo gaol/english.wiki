@@ -5,3 +5,9 @@
 - Senegal: "塞内加尔"
 
 - premise: "场地"
+
+- rural: "农村的"
+- suburb: "郊区"
+- suburban: "郊区的"
+- urban: "城市的"
+- village: "小村庄"
